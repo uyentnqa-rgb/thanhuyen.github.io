@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uyentnqa-rgb.github.io/thanhuyen.github.io/sitemap.xml
