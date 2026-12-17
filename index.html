@@ -109,12 +109,6 @@ body>nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:18
 @keyframes rise{from{opacity:0;transform:translateY(24px)}}
 @keyframes rise2{from{opacity:0;transform:translateY(36px) scale(.97)}}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.frame{order:-1;width:min(84%,380px);margin-bottom:10px}}
-.cta2{margin-top:12px;align-items:center}
-.cvdl{display:inline-flex;align-items:center;gap:4px;min-height:50px;padding:4px 4px 4px 22px;border:1.5px solid var(--line);border-radius:999px;color:var(--blue);font:600 15px var(--sans)}
-.cvdl .lbl{display:inline-flex;align-items:center;gap:8px;margin-right:8px}
-.cvdl a{min-width:52px;min-height:40px;display:grid;place-items:center;padding:0 12px;border-radius:999px;text-decoration:none;font:600 13.5px var(--sans);color:var(--mute);transition:background .3s,color .3s}
-.cvdl a:hover{background:var(--tint);color:var(--blue)}
-[data-lang=en] .cvdl a[hreflang=en],[data-lang=vi] .cvdl a[hreflang=vi]{background:var(--deep);color:var(--sun)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 </style>
 <header class="band hero" id="top">
@@ -127,9 +121,6 @@ body>nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:18
       <div class="cta rise d4">
         <a class="btn pri" href="#work"><span class="en">View case studies</span><span class="vi">Xem các case study</span><span class="ar">→</span></a>
         <a class="btn sec" href="#contact"><span class="en">Get in touch</span><span class="vi">Liên hệ</span></a>
-      </div>
-      <div class="cta cta2 rise d4">
-        <div class="cvdl" role="group" aria-labelledby="cv-h"><span class="lbl" id="cv-h"><span aria-hidden="true">↓</span><span class="en">Download CV</span><span class="vi">Tải CV</span></span><a href="assets/cv/Nguyen-Thanh-Uyen_CV_Executive_EN.pdf" hreflang="en" type="application/pdf" download="Nguyen-Thanh-Uyen_CV_Executive_EN.pdf"><span class="sr"><span class="en">English CV, PDF: </span><span class="vi">CV tiếng Anh, PDF: </span></span>EN</a><a href="assets/cv/Nguyen-Thanh-Uyen_CV_Executive_VI.pdf" hreflang="vi" type="application/pdf" download="Nguyen-Thanh-Uyen_CV_Executive_VI.pdf"><span class="sr"><span class="en">Vietnamese CV, PDF: </span><span class="vi">CV tiếng Việt, PDF: </span></span>VI</a></div>
         <a class="btn sec" href="https://linkedin.com/in/uyen-nguyen-thanh-sunny897" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span class="ar" aria-hidden="true">↗</span><span class="sr"><span class="en"> (opens in a new tab)</span><span class="vi"> (mở trong tab mới)</span></span></a>
       </div>
     </div>
@@ -859,10 +850,6 @@ figure{margin:0}figcaption{color:var(--mute);font-size:14px;margin-top:12px}
 .contact a,.contact div{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid #22386b;text-decoration:none;color:#fff;font-size:16px;overflow-wrap:anywhere}
 .contact small{color:var(--sun);font-weight:600;font-size:13.5px;flex:none}
 .contact a:hover span{color:var(--sun)}
-.contact .cvpick{display:flex;flex-wrap:wrap;gap:8px}
-.contact .cvpick a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 16px;border:1px solid #2c4680;border-radius:999px;font-size:14.5px;font-weight:600;color:#fff;transition:background .3s,color .3s,border-color .3s}
-.contact .cvpick a:hover{border-color:var(--sun);color:var(--sun)}
-[data-lang=en] .contact .cvpick a[hreflang=en],[data-lang=vi] .contact .cvpick a[hreflang=vi]{background:var(--sun);border-color:var(--sun);color:var(--night)}
 .copy{margin-top:clamp(40px,6vw,80px);padding-top:22px;border-top:1px solid #22386b;color:#8f9dbd;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;position:relative}
 @media(max-width:860px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
@@ -879,7 +866,6 @@ figure{margin:0}figcaption{color:var(--mute);font-size:14px;margin-top:12px}
     <div class="contact">
       <a href="mailto:uyentn.qa@gmail.com"><span>uyentn.qa@gmail.com</span><small>Email</small></a>
       <a href="https://linkedin.com/in/uyen-nguyen-thanh-sunny897" target="_blank" rel="noopener noreferrer"><span>linkedin.com/in/uyen-nguyen-thanh-sunny897 <span aria-hidden="true">↗</span></span><small>LinkedIn</small><span class="sr"><span class="en"> (opens in a new tab)</span><span class="vi"> (mở trong tab mới)</span></span></a>
-      <div class="cvrow"><span class="cvpick" role="group" aria-labelledby="cv-c"><a href="assets/cv/Nguyen-Thanh-Uyen_CV_Executive_EN.pdf" hreflang="en" type="application/pdf" download="Nguyen-Thanh-Uyen_CV_Executive_EN.pdf"><span class="sr"><span class="en">English CV, PDF: </span><span class="vi">CV tiếng Anh, PDF: </span></span><span class="en">English</span><span class="vi">Tiếng Anh</span></a><a href="assets/cv/Nguyen-Thanh-Uyen_CV_Executive_VI.pdf" hreflang="vi" type="application/pdf" download="Nguyen-Thanh-Uyen_CV_Executive_VI.pdf"><span class="sr"><span class="en">Vietnamese CV, PDF: </span><span class="vi">CV tiếng Việt, PDF: </span></span><span class="en">Vietnamese</span><span class="vi">Tiếng Việt</span></a></span><small id="cv-c"><span class="en">CV · PDF</span><span class="vi">CV · PDF</span></small></div>
       <div><span><span class="en">Ho Chi Minh City, Vietnam</span><span class="vi">TP. Hồ Chí Minh, Việt Nam</span></span><small><span class="en">Based in</span><span class="vi">Nơi ở</span></small></div>
     </div>
   </div>
